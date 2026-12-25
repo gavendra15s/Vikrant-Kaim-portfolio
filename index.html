@@ -3,11 +3,53 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Dr. Vikrant Kaim, CARE, IIT Delhi</title>
-<link rel="stylesheet" href="/style.css">
+<title>Home | Dr. Vikrant Kaim, CARE, IIT Delhi</title>
+<link rel="stylesheet" href="style.css">
 </head>
 <body>
-<div id="root"></div>
-<script type="module" src="/src/main.jsx"></script>
+<header class="topbar">
+<button id="menuBtn" aria-label="Menu" aria-controls="topnav" aria-expanded="false">&#9776;</button>
+<a class="brand" href="index.html"><img src="assets/care.png" alt="CARE, IIT Delhi"><span>Bio Electromagnetic Research Group</span></a>
+<nav class="topnav" id="topnav"><div class='navitem'><a href='index.html' class='active'>Home</a></div>
+<div class='navitem hasdrop'><a href='research.html'>Research</a><button aria-label='Research submenu' aria-expanded='false'></button><div class='dropdown'><a href='research-funding.html'>Research Funding</a><a href='facilities.html'>Facilities</a><a href='professional-services.html'>Professional Services</a><a href='invited-talks.html'>Invited Talks</a></div></div>
+<div class='navitem'><a href='publications.html'>Publication</a></div>
+<div class='navitem'><a href='teaching.html'>Teaching</a></div>
+<div class='navitem hasdrop'><a href='people.html'>People</a><button aria-label='People submenu' aria-expanded='false'></button><div class='dropdown'><a href='group.html'>Group</a></div></div>
+<div class='navitem'><a href='gallery.html'>Gallery</a></div></nav>
+<button id="searchBtn" aria-label="Search site"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><circle cx="10" cy="10" r="6"/><path d="M15 15L22 22"/></svg></button>
+</header>
+<dialog aria-label="Search site"><form method="dialog"><input type="search" placeholder="Search this site" aria-label="Search this site" autofocus><button type="button" aria-label="Close search">×</button></form><div id="results" aria-live="polite"></div></dialog>
+<div class="banner home"><h1>Bio Electromagnetic Research Group</h1><p>Centre for Applied Research in Electronics (CARE), IIT Delhi</p></div>
+<main>
+<div class='content'><div class="home-intro">
+<div><p class="eyebrow">A research group at CARE, IIT Delhi</p><h2 class="about">Engineering closer<br>to the human body.</h2></div>
+<p class="home-statement">We design implantable, ingestible, and injectable biomedical devices that help us see, sense, and communicate inside the body.</p>
+</div>
+<a class="announcement-card" href="group.html#join"><span class="announcement-index">Open call · 2026</span><strong>We are looking for motivated PhD and Master’s students.</strong><span>Explore the group and apply ↗</span></a>
+<section class="about-grid"><div><p class="welcome">Welcome to the Bio Electromagnetic Research Group.</p>
+<p>We are part of the <a href="https://care.iitd.ac.in/Research/MW/Microwave.html">Microwave Group</a> at the Centre for Applied Research in Electronics (<a href="https://care.iitd.ac.in/">CARE</a>), <a href="https://iitd.ac.in/">IIT Delhi</a>.</p>
+<p>Our work brings together applied electromagnetics, biomedical devices, and experimental validation. We ask practical questions: how can a camera transmit from a swallowable capsule? How can an implant in the eye receive power and data?</p>
+<a class="text-link" href="research.html">See our research ↗</a></div><figure class="about-image"><img src="assets/campus.jpg" alt="IIT Delhi campus"><figcaption>Centre for Applied Research in Electronics, IIT Delhi</figcaption></figure></section>
+<section class="focus-section"><div class="section-heading"><p class="eyebrow">Where we work</p><h2>Three routes into the body</h2></div><div class="focus-grid">
+<a class="focus-card" href="research.html"><img src="assets/awards/tbme-cover-2024.jpg" alt="Eye implant research"><span>01 · Eye implants</span><strong>Restoring vision through tiny devices.</strong><b>Explore ↗</b></a>
+<a class="focus-card" href="research.html"><img src="assets/teaching/body-model.jpg" alt="Brain implant modelling"><span>02 · Brain implants</span><strong>Modelling the body before building inside it.</strong><b>Explore ↗</b></a>
+<a class="focus-card" href="research.html"><img src="assets/research/capsule.jpg" alt="Wireless capsule endoscopy"><span>03 · Capsule endoscopy</span><strong>Making a swallowable device communicate.</strong><b>Explore ↗</b></a>
+</div></section>
+<section class="home-pi"><div class="home-pi-image"><a href="pi.html"><img src="assets/vikrant_transparent.png" alt="Dr. Vikrant Kaim"></a><span>Principal Investigator</span></div><div class="home-pi-copy"><p class="eyebrow">People behind the work</p><h2>Dr. Vikrant Kaim</h2><p>Assistant Professor at CARE, IIT Delhi. His research spans applied electromagnetics and implantable, ingestible, and injectable biomedical devices.</p><p>He publishes in <i>IEEE Transactions on Biomedical Engineering</i>, <i>IEEE Transactions on Antennas and Propagation</i>, and <i>Scientific Reports</i>.</p><div class="home-pi-links"><a class="text-link" href="pi.html">Profile ↗</a><a class="text-link" href="assets/Vikrant-Kaim-CV.pdf">CV · Updated till <span data-current-month-year></span> ↗</a></div></div></section></div>
+</main>
+<footer class="site-footer">
+<div class="footer-inner">
+ <div class="footer-pi">
+ <strong>Dr. Vikrant Kaim</strong><br>
+ Assistant Professor<br>
+ Room 323-D, Block-III,<br>CARE, IIT Delhi,<br>
+ Hauz Khas, New Delhi - 110016<br>
+ Email: <a href="mailto:vkaim@care.iitd.ac.in">vkaim@care.iitd.ac.in</a><br>
+ Tel.: +91-11-2659-1983
+ </div>
+ <a href="https://care.iitd.ac.in/"><img src="assets/care.png" alt="Centre for Applied Research in Electronics, IIT Delhi"></a>
+ </div>
+ </footer>
+<script src="search-index.js"></script><script src="script.js"></script>
 </body>
 </html>
