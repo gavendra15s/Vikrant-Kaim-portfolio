@@ -90,13 +90,14 @@ li{margin:10px 0}
  :root{--width:90%}
  .topbar{padding:0 6px}
  #menuBtn{display:block;margin-right:8px}
- .topnav{display:none;position:absolute;top:100%;left:0;width:min(360px,100vw);max-height:calc(100dvh - 56px);overflow:auto;background:var(--blue);padding:12px 20px;box-shadow:0 5px 12px #0003}
+  .topnav{display:none;position:fixed;top:56px;left:0;right:0;width:100vw;max-height:calc(100dvh - 56px);overflow:auto;background:var(--card);color:var(--ink);padding:12px 20px 22px;box-shadow:0 12px 24px #40352f33;border-top:1px solid var(--line);z-index:20}
  .topnav.open{display:block}
  .navitem{height:auto;flex-wrap:wrap;justify-content:space-between}
  .navitem>a{padding:12px 0;flex:1}
  .navitem:has(.active){box-shadow:none;font-weight:bold}
  .navitem button{width:48px}
- .dropdown{position:static;width:100%;box-shadow:none;font-weight:400;font-size:16px}
+  .topnav a{color:var(--ink)}.topnav a:hover{color:var(--red)}
+  .dropdown{position:static;width:100%;box-shadow:none;background:transparent;color:var(--ink);font-weight:400;font-size:16px}
  .row,.topic{grid-template-columns:60% 36%;gap:24px 4%}
   .footer-inner{font-size:15px;grid-template-columns:46% 51%}
 }
